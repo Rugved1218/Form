@@ -67,9 +67,28 @@ html {
 }
 
 .Quote{
+
+    background-color:whitesmoke;
+
     grid-column:2;
     grid-row:1;
+
+    font-weight:600;
+    font-size:24px;
+
+    box-sizing:border-box;
+    padding-top:75px;
+    padding-right:30px;
+
+    padding-left:30px;
+    display:flex;
+    justify-content:center;
+    flex-direction:column;
+    gap:20px;
+
 }
+
+.
 
 
 
