@@ -1,3 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont,
+               'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
 @font-face{
     font-family:"Norse";
     src:url("./items/Norse-Bold.otf")
@@ -19,8 +26,8 @@ html {
 
 .container{
     display:grid;
-    grid-template-columns:1fr 3fr;
-    grid-template-rows:2fr 1fr 2fr;
+    grid-template-columns:1fr 2.2fr;
+    grid-template-rows:1.25fr 1fr 1fr;
     height:100vh;
     max-height:100vh;
     box-sizing:border-box;
@@ -88,7 +95,87 @@ html {
 
 }
 
-.
+.form{
+    padding:20px;
+    padding-left:64px;
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    
+    
+}
+
+form{
+     display:grid;
+     grid-template-columns: 1fr 2fr;
+     gap:10px;
+}
+
+.form-head{
+    font-size:20px;
+    font-weight:700;
+}
+
+label{
+    font-size:12px;
+    font-weight:600;
+}
+
+input{
+    box-sizing:border-box;
+    display:block;
+    border:1px solid #E5E7EB;
+
+    font-size:14px;
+    font-weight:400;
+    letter-spacing: 0.08em;
+    padding:5px;
+    padding-left:10px;
+}
+
+input:invalid{
+    outline:none;
+    border-color:red;
+    
+}
+
+input:focus{
+    outline:none;
+    border-color:blue;
+    box-shadow: 0 0 0 2px rgba(37,99,235,0.2);
+    
+}
+
+.sign-login{
+    background-color:whitesmoke;
+    padding-left:60px;
+}
+
+#submit-button{
+    background-color: #596D48;
+    color:whitesmoke;
+    padding:10px;
+    margin-top:20px;
+    margin-bottom:10px;
+    
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont,
+               'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+               width:200px;
+    font-size:14px;
+    font-weight:700;
+}
+
+.login{
+    font-size:14px;
+    font-weight:600;
+}
+
+.login>a{
+    text-decoration:none;
+    color:#596D48;
+}
+
+
 
 
 

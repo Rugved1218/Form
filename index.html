@@ -17,14 +17,59 @@
             </div>
             
         </div>
+
         <div class="Quote">
             <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up now to get started.
             </p>
 
             <p>You know you want to..</p>
         </div>
-        <div class="form">f</div>
-        <div class="sign-login">s</div>
+
+        <div class="form">
+
+            <div CLASS="form-head">Let's do this!</div>
+
+            <form id="Signin-form">
+
+                <div class="First_Name">
+                    <label for="first-name">FIRST NAME</label>
+                    <input id="first-name" name="user_firstName" type="text" pattern="^[a-zA-Z]+([ \-\.']+[a-zA-Z]+)*$" title="Enter valid first name(using letters, space or . - only) ">
+                </div>
+
+                <div class="Last_Name">
+                    <label for="last-name">LAST NAME</label>
+                    <input id="last-name" name="user_lastName" type="text" pattern="^[a-z,A-Z]+$" title="Enter valid Last name(Using letters only)">
+                </div>
+
+                <div class="email">
+                    <label for="email-id">EMAIL</label>
+                    <input id="email-id" name="user_email" type="email" >
+                </div>
+
+                <div class="phoneNo">
+                    <label for="phNo">PHONE NUMBER</label>
+                    <input id="phNo" name="user_phoneNo" type="tel" pattern="[0-9]{10}" title="Enter valid 10 digits Phone No">
+                </div>
+
+                <div class="password">
+                    <label for="pwd">PASSWORD</label>
+                    <input id="pwd" name="user_pwd" type="password" required pattern="/^(?=.*\d)(?=.*\[a-z])(?=.*\[A-Z])(?=.*[!@#$%^&*()_+-]).{8,}$/">
+                </div>
+
+                <div class="passwordConfirm">
+                    <label for="pwdC">CONFIRM PASSWORD</label>
+                    <input id="pwdC" name="user_pwdC" type="password" required pattern="/^(?=.*\d)(?=.*\[a-z])(?=.*\[A-Z])(?=.*[!@#$%^&*()_+-]).{8,}$/">
+                </div>
+
+
+            </form>
+        </div>
+
+        <div class="sign-login"> 
+            <button type="submit" form="Signin-form" id="submit-button">Create Account</button>
+            <div class="login">Already have an account? <a href="">Log in</a></div>
+            
+        </div>
         
     </div>
     
